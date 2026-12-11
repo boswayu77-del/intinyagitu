@@ -1,5 +1,5 @@
 /**
- * Name : Instagram Profile 2 (Profil Instagram Tema Gelap — Banner, Highlight & Lagu)
+ * Name : Instagram Profile 2
  * Bot  : Alya Ai
  * Creator : Sinjuganteng
  * Usage :
