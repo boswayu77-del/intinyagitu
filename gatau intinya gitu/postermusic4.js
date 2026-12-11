@@ -1,15 +1,11 @@
 /**
- * Name : Poster Music 4 (Orbit Kartu Musik — kartu kaca neon mengelilingi orang)
+ * Name : Poster Music 4 
  * Bot  : Alya Ai
  * Usage :
- *   .postermusic4 lagu1 | lagu2 | ... | lagu9           → video orbit (default 12s, maks 20s)
+ *   .postermusic4 lagu1 | lagu2 | ... | lagu9           → video 
  *   .postermusic4 15s #2 | lagu1 | lagu2 | lagu3        → durasi 15s, audio lagu ke-2
- *   .postermusic4img lagu1 | lagu2 | lagu3 | lagu4      → poster HD 1080x1920
- *   .postermusic4 asli | lagu1 | lagu2                  → pakai suara asli video
- *   Reply/caption FOTO  → background orang dihapus otomatis, kartu mengelilingi orang
- *   Reply/caption VIDEO → background dihapus per frame (maks 20s), prosesnya lebih lama dari foto
- * Catatan : berdiri sendiri, tidak mengubah .postermusic dan .postermusic2.
-**/
+ *   .postermusic4img lagu1 | lagu2 | lagu3 | lagu4      → poster
+ **/
 
 import { spawn } from 'node:child_process'
 import crypto from 'node:crypto'
