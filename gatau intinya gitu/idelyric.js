@@ -1,7 +1,7 @@
 /**
- * Name    : IDE Lyric (Cinematic 7-Scene Kinetic Typography + Play2 Scraper / Audio-Video)
+ * Name    : IDE Lyric (Cinematic 7-Scene Kinetic Typograph) 
  * Bot     : Alya Ai
- * Creator : NotZack (@mhmmd.z.k_)
+ * Creator : Sinjugtg
  * Usage   : .idelyric <judul lagu> [mulai] [akhir] [30|60|120]
  */
 
