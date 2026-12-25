@@ -1,4 +1,8 @@
-// Author: NotZack (@mhmmd.z.k_)
+/*
+ * Name: Intro Petition Bpk jeus
+ * Creator : Sinjuganteng
+ * Usage : .introvid AMBATUKAM --tema gold
+*/
 
 import fs from 'fs';
 import os from 'os';
