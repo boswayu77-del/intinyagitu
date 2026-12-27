@@ -4,7 +4,7 @@
 │ › 𝗔𝘂𝘁𝗵𝗼𝗿  : Sinjuganteng
 │ › 𝗦𝗼𝘂𝗿𝗰𝗲  : https://komiku(.)to
 │ › 𝗥𝘂𝗻𝘁𝗶𝗺𝗲 : Node.js 18+ / Termux (Zero Dependency)
-│ › 𝗦𝗰𝗿𝗶𝗽𝘁  : [isi link gist / repo kamu]
+│ › 𝗦𝗰𝗿𝗶𝗽𝘁  : https://github.com/boswayu77-del/intinyagitu/blob/main/gatau%20intinya%20gitu/scrape/komiku.mjs
 └─ 𝗡𝗼𝘁𝗲 : Bebas pakai & modifikasi, cukup cantumkan kredit author.
 
 *Fitur Utama :*
