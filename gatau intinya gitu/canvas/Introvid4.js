@@ -1,3 +1,10 @@
+/*
+ * Name = Intro 4 Jam 
+ * Creator = Sinjuganteng
+ * Bot = NAHIDA AU
+ * Note = jgn hps wm buat g mdh
+*/
+
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
