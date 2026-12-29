@@ -1,3 +1,10 @@
+/*
+ * Name = Typography 2
+ * Creator = Sinjuganteng
+ * Bot = NAHIDA AU
+ * Note = jgn hps wm buat g mdh
+*/
+
 import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas'
 import { downloadContentFromMessage } from '@whiskeysockets/baileys'
 import { spawn } from 'child_process'
