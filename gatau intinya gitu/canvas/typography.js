@@ -1,3 +1,10 @@
+/*
+ * Name = Typography gtw
+ * Creator = Sinjuganteng
+ * Bot = NAHIDA AI
+ * Note = jgn hps wm
+*/
+
 import fs from 'fs'
 import os from 'os'
 import path from 'path'
