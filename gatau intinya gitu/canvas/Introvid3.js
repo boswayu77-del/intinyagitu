@@ -1,3 +1,10 @@
+/*
+ * Name = Intro 4 Vid Jam 
+ * Creator = Sinjuganteng
+ * Bot = NAHIDA AI
+ * Note = jgn hps wm. 
+*/
+
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
