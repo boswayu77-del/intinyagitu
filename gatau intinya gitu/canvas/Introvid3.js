@@ -1,5 +1,5 @@
 /*
- * Name = Intro 4 Vid Jam 
+ * Name = Intro 3 Vid Jam 
  * Creator = Sinjuganteng
  * Bot = NAHIDA AI
  * Note = jgn hps wm. 
