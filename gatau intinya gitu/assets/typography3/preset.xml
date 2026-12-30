@@ -1,0 +1,1144 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2025-08-12 12:40 PM
+5.0.272.1028383 (1028383)
+1b819fc (6 Mei 2025 21.08.15)
+-->
+<scene title="line without a hook 1" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="25799" fps="30" modifiedTime="1754977202632" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="amproj:3bff5b0decbe3d36eccecc354c0cf9ce.mp4" filename="3bff5b0decbe3d36eccecc354c0cf9ce.mp4" title="3bff5b0decbe3d36eccecc354c0cf9ce.mp4" type="video/mp4" duration="32700000" size="7030389" fps="0.30" sig="EA76EA354CA06D737CD4ADD71F725D8006ECCD96" orientation="0" infoUpdated="1754977193910" width="576" height="1024" />
+  <media uri="amproj:b28e1447c1ac3cba613629e0db2af6ea.jpg" filename="b28e1447c1ac3cba613629e0db2af6ea.jpg" title="b28e1447c1ac3cba613629e0db2af6ea.jpg" type="image/jpeg" size="217973" sig="6D3D835860A0D512575B735E8C366CBE87FA5BAE" orientation="0" infoUpdated="1754977193910" width="736" height="1472" />
+  <media uri="amproj:26cf3c80b7b5923f89fba8fe140dd660.jpg" filename="26cf3c80b7b5923f89fba8fe140dd660.jpg" title="26cf3c80b7b5923f89fba8fe140dd660.jpg" type="image/jpeg" size="62955" sig="5F11207CBA80EC610C8A9E9D9723532B95FDD860" orientation="0" infoUpdated="1754977193910" width="600" height="936" />
+  <media uri="amproj:075cbbdbbf276724947499e652e89fe2.jpg" filename="075cbbdbbf276724947499e652e89fe2.jpg" title="075cbbdbbf276724947499e652e89fe2.jpg" type="image/jpeg" size="49249" sig="E21A41847B13670A97D726AF9A7140908D581416" orientation="0" infoUpdated="1754977193910" width="736" height="1310" />
+  <media uri="amproj:33fe1189826fe37bf646dbbbc3ae8bfe.jpg" filename="33fe1189826fe37bf646dbbbc3ae8bfe.jpg" title="33fe1189826fe37bf646dbbbc3ae8bfe.jpg" type="image/jpeg" size="255285" sig="60F71108A26ABFC0256C49655BB206066A4626F2" orientation="0" infoUpdated="1754977193910" width="682" height="1024" />
+  <media uri="amproj:0f43be8dabefdf7566ef0c3e13f66dc6.jpg" filename="0f43be8dabefdf7566ef0c3e13f66dc6.jpg" title="0f43be8dabefdf7566ef0c3e13f66dc6.jpg" type="image/jpeg" size="74694" sig="1DE3F6F60838476F961B5AD10F0F12C53FD8EDAA" orientation="0" infoUpdated="1754977193910" width="564" height="564" />
+  <media uri="amproj:980563de9d8c8b7c72a4035a718ff5d4.jpg" filename="980563de9d8c8b7c72a4035a718ff5d4.jpg" title="980563de9d8c8b7c72a4035a718ff5d4.jpg" type="image/jpeg" size="125669" sig="96B9EDFDC385B2099AFDB859DEE4032D160623A9" orientation="0" infoUpdated="1754977193910" width="736" height="735" />
+  <media uri="amproj:1000119595..jpg" type="image/jpeg" duration="0" sig="EF51F4A8C9B3EF91D62EB5F22FD4A55312574D64" orientation="0" infoUpdated="1754977193910" width="0" height="0" />
+  <bookmark t="1316" />
+  <bookmark t="4750" />
+  <bookmark t="8916" />
+  <bookmark t="12350" />
+  <bookmark t="16616" />
+  <bookmark t="21916" />
+  <bookmark t="23816" />
+  <bookmark t="19083" />
+  <bookmark t="7583" />
+  <bookmark t="13783" />
+  <bookmark t="14316" />
+  <bookmark t="25783" />
+  <audio id="12352529" label="3bff5b0decbe3d36eccecc354c0cf9ce.mp4" startTime="0" endTime="25799" src="amproj:3bff5b0decbe3d36eccecc354c0cf9ce.mp4" outTime="25799" mediaFillMode="fill">
+    <gain>
+      <kf t="0.939959" v="1.000000" />
+      <kf t="0.999380" v="0.000000" e="cubicBezier 0.0 0.9683802 0.58 1.0" />
+    </gain>
+  </audio>
+  <shape id="12352530" label="b28e1447c1ac3cba613629e0db2af6ea.jpg" startTime="0" endTime="4765" fillType="media" fillImage="amproj:b28e1447c1ac3cba613629e0db2af6ea.jpg" mediaFillMode="fill" parent="12352542" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,659.500000" />
+      <scale value="3.871296,3.871296" />
+      <rotation value="-90.000000" />
+    </transform>
+    <property name="size" type="vec2" value="270.000000,540.000000" />
+  </shape>
+  <embedScene id="12352541" label="Group 1 Copy 5" startTime="833" endTime="1298" fillType="intrinsic" outTime="465" mediaFillMode="fill" parent="12352542">
+    <transform />
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="599" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="12352531" startTime="0" endTime="99" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Autography.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352532" label="she's a she's a lady Copy" startTime="100" endTime="265" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352533" label="she's a she's a lady Copy 2" startTime="266" endTime="432" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Shakies-Web-PS.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352534" label="she's a she's a lady Copy 3" startTime="433" endTime="599" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Copeland.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+    </scene>
+  </embedScene>
+  <embedScene id="12352535" label="Group 1" startTime="1300" endTime="1899" fillType="intrinsic" mediaFillMode="fill" parent="12352542">
+    <transform />
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="599" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="12352531" startTime="0" endTime="99" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Autography.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352532" label="she's a she's a lady Copy" startTime="100" endTime="265" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352533" label="she's a she's a lady Copy 2" startTime="266" endTime="432" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Shakies-Web-PS.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352534" label="she's a she's a lady Copy 3" startTime="433" endTime="599" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Copeland.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+    </scene>
+  </embedScene>
+  <embedScene id="12352536" label="Group 1 Copy" startTime="1900" endTime="2499" fillType="intrinsic" outTime="599" mediaFillMode="fill" parent="12352542">
+    <transform />
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="599" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="12352531" startTime="0" endTime="99" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352532" label="she's a she's a lady Copy" startTime="100" endTime="265" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Autography.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352533" label="she's a she's a lady Copy 2" startTime="266" endTime="432" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Shakies-Web-PS.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352534" label="she's a she's a lady Copy 3" startTime="433" endTime="599" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Copeland.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+    </scene>
+  </embedScene>
+  <embedScene id="12352537" label="Group 1 Copy 2" startTime="2500" endTime="3099" fillType="intrinsic" outTime="599" mediaFillMode="fill" parent="12352542">
+    <transform />
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="599" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="12352531" startTime="0" endTime="99" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352532" label="she's a she's a lady Copy" startTime="100" endTime="265" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352533" label="she's a she's a lady Copy 2" startTime="266" endTime="432" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Shakies-Web-PS.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352534" label="she's a she's a lady Copy 3" startTime="433" endTime="599" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Autography.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+    </scene>
+  </embedScene>
+  <embedScene id="12352538" label="Group 1 Copy 3" startTime="3100" endTime="3699" fillType="intrinsic" mediaFillMode="fill" parent="12352542">
+    <transform />
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="599" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="12352531" startTime="0" endTime="99" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Autography.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352532" label="she's a she's a lady Copy" startTime="100" endTime="265" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352533" label="she's a she's a lady Copy 2" startTime="266" endTime="432" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Shakies-Web-PS.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352534" label="she's a she's a lady Copy 3" startTime="433" endTime="599" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Copeland.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+    </scene>
+  </embedScene>
+  <embedScene id="12352539" label="Group 1 Copy 4" startTime="3700" endTime="4165" fillType="intrinsic" outTime="465" mediaFillMode="fill" parent="12352542">
+    <transform />
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="599" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="12352531" startTime="0" endTime="99" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Autography.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352532" label="she's a she's a lady Copy" startTime="100" endTime="265" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352533" label="she's a she's a lady Copy 2" startTime="266" endTime="432" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Shakies-Web-PS.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352534" label="she's a she's a lady Copy 3" startTime="433" endTime="599" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Copeland.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+    </scene>
+  </embedScene>
+  <embedScene id="12352561" label="Group 1 Copy 6" startTime="4166" endTime="4765" fillType="intrinsic" mediaFillMode="fill" parent="12352542">
+    <transform />
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="599" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="12352531" startTime="0" endTime="99" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Autography.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352532" label="she's a she's a lady Copy" startTime="100" endTime="265" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352533" label="she's a she's a lady Copy 2" startTime="266" endTime="432" fillType="color" mediaFillMode="fill" size="24.000000" font="imported?name=Shakies-Web-PS.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+      <text id="12352534" label="she's a she's a lady Copy 3" startTime="433" endTime="599" fillType="color" mediaFillMode="fill" size="20.000000" font="imported?name=Copeland.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="960.000000,540.000000,657.892578" />
+          <scale value="2.337891,2.337891" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <content>she's a she's a lady </content>
+      </text>
+    </scene>
+  </embedScene>
+  <nullobj id="12352542" label="Nol 1" startTime="0" endTime="4765" mediaFillMode="fill" parent="12352543" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.000000" v="0.000000,-429.000000,-581.000000" />
+        <kf t="0.996852" v="4.795349,1.216187,-581.000000" e="cubicBezier 0.43782634 0.0 0.0013884902 1.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352543" label="Nol 2" startTime="4133" endTime="4765" mediaFillMode="fill" type="perspective">
+    <transform>
+      <location>
+        <kf t="-0.026899" v="960.000000,540.000000,0.000000" />
+        <kf t="0.976266" v="960.000000,957.935181,0.000000" e="cubicBezier 0.42 0.0 1.0 0.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <shape id="12352544" label="26cf3c80b7b5923f89fba8fe140dd660.jpg" startTime="4733" endTime="8932" fillType="media" fillImage="amproj:26cf3c80b7b5923f89fba8fe140dd660.jpg" mediaFillMode="fill" parent="12352568" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,183.976563" />
+      <scale value="3.789815,3.789815" />
+    </transform>
+    <property name="size" type="vec2" value="346.000000,540.000000" />
+  </shape>
+  <embedScene id="12352550" label="Group 2" startTime="4733" endTime="8932" fillType="intrinsic" mediaFillMode="fill" parent="12352568">
+    <transform>
+      <location value="177.989258,69.833374,183.023438" />
+      <pivot value="-185.867188,-29.500000" />
+      <scale value="0.870370,0.870370" />
+      <rotation value="14.268292" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <shadow direction="outside">
+      <size value="9.000000" />
+      <offset value="3.000000,16.000000" />
+    </shadow>
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="4199" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12352547" label="Proyek Baru 113 [AFF7836].png" startTime="0" endTime="4199" fillType="color" fillImage="amproj:1000119595..jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="774.132813,510.500000,180.500000" />
+          <scale value="0.450000,0.450000" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+      <shape id="12352549" label="Proyek Baru 113 [AFF7836].png Copy" startTime="0" endTime="4199" fillType="media" fillImage="amproj:1000119595..jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="774.132813,510.500000,180.500000" />
+          <scale value="0.405556,0.405556" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12352552" label="Group 2 Copy 2" startTime="4733" endTime="8932" fillType="intrinsic" mediaFillMode="fill" parent="12352568">
+    <transform>
+      <location value="196.419189,37.333374,183.023438" />
+      <pivot value="-185.867188,-29.500000" />
+      <scale value="0.870370,0.870370" />
+      <rotation value="2.195122" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <shadow direction="outside">
+      <size value="19.000000" />
+      <offset value="3.000000,22.000000" />
+    </shadow>
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="4199" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12352547" label="Proyek Baru 113 [AFF7836].png" startTime="0" endTime="4199" fillType="color" fillImage="amproj:1000119595..jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="774.132813,510.500000,180.500000" />
+          <scale value="0.450000,0.450000" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+      <shape id="12352549" label="Proyek Baru 113 [AFF7836].png Copy" startTime="0" endTime="4199" fillType="media" fillImage="amproj:1000119595..jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="774.132813,510.500000,180.500000" />
+          <scale value="0.405556,0.405556" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12352551" label="Group 2 Copy" startTime="4733" endTime="8932" fillType="intrinsic" outTime="4199" mediaFillMode="fill" parent="12352568">
+    <transform>
+      <location value="247.419189,14.333374,183.023438" />
+      <pivot value="-185.867188,-29.500000" />
+      <scale value="0.870370,0.870370" />
+      <rotation value="-7.682922" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.pagecurl" locallyApplied="true">
+      <property name="progress" type="float">
+        <kf t="0.504168" v="0.290000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="0.004049" v="0.000000" />
+        <kf t="0.996190" v="0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </property>
+      <property name="radius" type="float" value="0.100000" />
+      <property name="angle" type="float" value="38.000000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="strength" type="float" value="0.100000" />
+      <property name="backColor" type="color" value="#ff888888" />
+      <property name="backAlpha" type="float" value="1.000000" />
+      <property name="backBlendMode" type="int" value="1" />
+      <property name="shineColor" type="color" value="#ffffffff" />
+      <property name="shineAlpha" type="float" value="1.000000" />
+      <property name="shineSpec" type="float" value="30.000000" />
+      <property name="shineBlendMode" type="int" value="2" />
+      <property name="dropShadowColor" type="color" value="#ff000000" />
+      <property name="dropShadowAlpha" type="float" value="0.800000" />
+      <property name="softDropShadow" type="bool" value="true" />
+      <property name="frontShadowColor" type="color" value="#ffffffff" />
+      <property name="frontShadowAlpha" type="float" value="1.000000" />
+      <property name="frontShadowBlendMode" type="int" value="2" />
+    </effect>
+    <shadow direction="outside">
+      <size value="14.000000" />
+    </shadow>
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="4199" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12352547" label="Proyek Baru 113 [AFF7836].png" startTime="0" endTime="4199" fillType="color" fillImage="amproj:1000119595..jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="774.132813,510.500000,180.500000" />
+          <scale value="0.450000,0.450000" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+      <shape id="12352549" label="Proyek Baru 113 [AFF7836].png Copy" startTime="0" endTime="4199" fillType="media" fillImage="amproj:1000119595..jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="774.132813,510.500000,180.500000" />
+          <scale value="0.405556,0.405556" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <text id="12352553" startTime="4733" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="177.819458,-177.000000,183.000000" />
+      <scale value="1.146484,1.146484" />
+      <rotation value="-7.682922" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside" />
+    <content>AND</content>
+  </text>
+  <text id="12352556" label="AND Copy" startTime="5066" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="194.319458,-125.500000,183.000000" />
+      <scale value="1.146484,1.146484" />
+      <rotation value="-7.682922" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside" />
+    <content>I </content>
+  </text>
+  <text id="12352562" label="AND Copy 2" startTime="5500" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="218.819458,-130.000000,183.000000" />
+      <scale value="1.146484,1.146484" />
+      <rotation value="-7.682922" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside" />
+    <content>AM</content>
+  </text>
+  <text id="12352563" label="AND Copy 3" startTime="5833" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="200.465332,-67.500000,183.000000" />
+      <scale value="1.146484,1.146484" />
+      <rotation value="-7.682922" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside" />
+    <content>JUST</content>
+  </text>
+  <text id="12352564" label="AND Copy 4" startTime="6466" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="207.965332,-10.000000,182.023438" />
+      <scale value="1.146484,1.146484" />
+      <rotation value="-7.682922" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside" />
+    <content>A</content>
+  </text>
+  <text id="12352565" label="AND Copy 5" startTime="6900" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="221.077393,58.508545,182.541931" />
+      <scale value="1.146484,1.146484" />
+      <rotation value="-7.682922" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside" />
+    <content>BOY</content>
+  </text>
+  <shape id="12352566" label="Persegi panjang 1" startTime="7366" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,164.500000" />
+      <scale value="10.709999,10.709999" />
+      <opacity>
+        <kf t="0.245211" v="1.000000" />
+        <kf t="-0.010217" v="0.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffe2d1c8" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.035000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <text id="12352567" startTime="7566" endTime="8932" fillType="color" mediaFillMode="fill" parent="12352568" size="18.000000" font="imported?name=Overthink.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="271.249878,0.000000,0.000000" />
+      <scale value="1.964844,1.964844" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <effect id="com.alightcreative.effects.drawing.progress" locallyApplied="true">
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float">
+        <kf t="0.988287" v="100.000000" e="cubicBezier 0.118896246 0.36639184 0.7097757 0.86639184" />
+        <kf t="0.036603" v="0.000000" />
+      </property>
+    </effect>
+    <shadow direction="outside" />
+    <content>he's singing</content>
+  </text>
+  <nullobj id="12352568" label="Nol 3" startTime="4733" endTime="8932" mediaFillMode="fill" parent="12352569" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.710407" v="-49.500000,0.000000,-743.023438" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.004049" v="-43.516785,-658.984192,-743.023438" />
+      </location>
+      <rotation>
+        <kf t="0.004049" v="0.000000" />
+        <kf t="0.710407" v="9.878049" e="cubicBezier 0.0 0.61920464 0.58 1.0" />
+      </rotation>
+    </transform>
+  </nullobj>
+  <nullobj id="12352569" label="Nol 4" startTime="7133" endTime="7599" mediaFillMode="fill" parent="12352570" type="perspective">
+    <transform>
+      <location>
+        <kf t="-0.036481" v="0.000000,0.000000,0.000000" />
+        <kf t="0.965665" v="0.000000,0.000000,233.500000" e="step 1.0 0.0" />
+      </location>
+      <rotation>
+        <kf t="-0.036481" v="0.000000" />
+        <kf t="0.965665" v="-10.975616" e="step 1.0 0.0" />
+      </rotation>
+    </transform>
+  </nullobj>
+  <nullobj id="12352570" label="Nol 5" startTime="7533" endTime="8932" mediaFillMode="fill" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.000000" v="960.000000,540.000000,-315.500000" />
+        <kf t="0.988563" v="960.000000,540.000000,-22.500000" e="cubicBezier 0.62112164 0.0 1.0 1.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <shape id="12352571" label="075cbbdbbf276724947499e652e89fe2.jpg" startTime="8900" endTime="12365" fillType="media" fillImage="amproj:075cbbdbbf276724947499e652e89fe2.jpg" mediaFillMode="fill" parent="12352581" s=".rect">
+    <transform>
+      <scale value="3.168317,3.168317" />
+    </transform>
+    <property name="size" type="vec2" value="303.000000,540.000000" />
+  </shape>
+  <shape id="12352575" label="Persegi panjang 2" startTime="8900" endTime="12365" fillType="color" mediaFillMode="fill" parent="12352581" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="0.000000,78.500000,0.000000" />
+      <scale value="6.239999,2.415001" />
+    </transform>
+    <fillColor value="#ff6085a2" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12352578" label="Persegi panjang 3" startTime="8900" endTime="12365" fillType="color" mediaFillMode="fill" parent="12352581" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="279.500000,-94.500061,0.000000" />
+      <scale value="1.925000,0.680000" />
+      <opacity>
+        <kf t="0.101010" v="0.380859" />
+        <kf t="0.004618" v="0.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffffe200" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12352579" label="Persegi panjang 3 Copy" startTime="9266" endTime="12365" fillType="color" mediaFillMode="fill" parent="12352581" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="-366.500000,29.629883,0.000000" />
+      <scale value="1.190000,0.625000" />
+      <opacity>
+        <kf t="0.112940" v="0.380859" />
+        <kf t="0.005163" v="0.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffffe200" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12352580" label="Persegi panjang 3 Copy 2" startTime="10000" endTime="12365" fillType="color" mediaFillMode="fill" parent="12352581" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="-87.000000,25.629883,0.000000" />
+      <scale value="1.515000,0.625000" />
+      <opacity>
+        <kf t="0.147992" v="0.380859" />
+        <kf t="0.006765" v="0.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffffe200" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <text id="12352574" startTime="8900" endTime="12365" fillType="color" mediaFillMode="fill" parent="12352581" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="0.000000,78.500000,0.000000" />
+      <scale value="1.884766,1.884766" />
+    </transform>
+    <content>He's singing "She's a, she's a lady
+And I am just a line without a hook </content>
+  </text>
+  <nullobj id="12352581" label="Nol 6" startTime="8900" endTime="12365" mediaFillMode="fill" parent="12352582" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.764791" v="0.000000,0.000000,-264.108429" e="cubicBezier 0.42 0.0 0.15182784 1.0" />
+        <kf t="0.000000" v="-0.016174,575.755859,-264.108429" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352582" label="Nol 7" startTime="11066" endTime="12365" mediaFillMode="fill" parent="12352583" type="perspective">
+    <transform>
+      <location>
+        <kf t="-0.012317" v="0.000000,0.000000,0.000000" />
+        <kf t="0.988453" v="0.000000,-1235.010010,0.000000" e="cubicBezier 0.42 0.0 1.0 0.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352583" label="Nol 8" startTime="8900" endTime="9799" mediaFillMode="fill" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.982202" v="960.000000,540.000000,0.000000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.000000" v="960.000000,540.000000,-262.500000" />
+      </location>
+    </transform>
+  </nullobj>
+  <shape id="12352584" label="26cf3c80b7b5923f89fba8fe140dd660.jpg" startTime="12333" endTime="16632" fillType="media" fillImage="amproj:26cf3c80b7b5923f89fba8fe140dd660.jpg" mediaFillMode="fill" parent="12352607" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,746.500000" />
+      <scale value="4.047222,4.047222" />
+    </transform>
+    <property name="size" type="vec2" value="346.000000,540.000000" />
+  </shape>
+  <embedScene id="12352588" label="Group 3" startTime="12333" endTime="16632" fillType="intrinsic" outTime="4299" mediaFillMode="fill" parent="12352607">
+    <transform>
+      <location value="187.500000,0.000000,741.500000" />
+      <pivot value="-270.500000,0.000000" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="4299" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12352586" label="Proyek Baru [91B90AF].png" startTime="0" endTime="4299" fillType="color" fillImage="amproj:980563de9d8c8b7c72a4035a718ff5d4.jpg" mediaFillMode="fill" s=".rect">
+        <transform lockAspectRatio="false">
+          <location value="689.500000,540.000000,742.500000" />
+          <scale value="0.908779,0.867593" />
+        </transform>
+        <property name="size" type="vec2" value="303.500000,540.000000" />
+      </shape>
+      <shape id="12352587" label="Proyek Baru [91B90AF].png Copy" startTime="0" endTime="4299" fillType="media" fillImage="amproj:980563de9d8c8b7c72a4035a718ff5d4.jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="689.500000,540.000000,742.500000" />
+          <scale value="0.802778,0.802778" />
+        </transform>
+        <property name="size" type="vec2" value="303.500000,540.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <text id="12352590" startTime="12333" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="97.000000,-276.500000,732.020447" />
+      <scale value="2.121094,2.121094" />
+    </transform>
+    <shadow direction="outside">
+      <size value="8.000000" />
+      <offset value="3.000000,8.000000" />
+    </shadow>
+    <content>AND</content>
+  </text>
+  <text id="12352593" label="AND Copy 6" startTime="12333" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="97.000000,-168.990356,732.020447" />
+      <scale value="2.121094,2.121094" />
+      <opacity>
+        <kf t="0.065829" v="1.000000" />
+        <kf t="0.003954" v="0.000000" />
+      </opacity>
+    </transform>
+    <shadow direction="outside">
+      <size value="8.000000" />
+      <offset value="3.000000,8.000000" />
+    </shadow>
+    <content>I AM </content>
+  </text>
+  <text id="12352594" label="AND Copy 7" startTime="12333" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="78.135742,-61.480713,732.020447" />
+      <scale value="2.121094,2.121094" />
+      <opacity>
+        <kf t="0.290765" v="1.000000" />
+        <kf t="0.220982" v="0.000000" />
+      </opacity>
+    </transform>
+    <shadow direction="outside">
+      <size value="8.000000" />
+      <offset value="3.000000,8.000000" />
+    </shadow>
+    <content>JUST</content>
+  </text>
+  <text id="12352595" startTime="14300" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="810.959473,-100.297699,727.019531" />
+      <scale value="2.382813,2.382813" />
+    </transform>
+    <content>THE</content>
+  </text>
+  <text id="12352596" label="THE Copy" startTime="14533" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="810.959473,15.596130,727.019531" />
+      <scale value="2.382813,2.382813" />
+    </transform>
+    <content>LINE</content>
+  </text>
+  <text id="12352597" label="THE Copy 2" startTime="15066" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="810.959473,136.624023,727.019531" />
+      <scale value="2.382813,2.382813" />
+    </transform>
+    <content>WITHOUT </content>
+  </text>
+  <text id="12352598" label="THE Copy 3" startTime="15966" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" size="18.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="512" align="left">
+    <transform>
+      <location value="812.459473,259.970825,727.019531" />
+      <scale value="2.382813,2.382813" />
+    </transform>
+    <content>A HOOK</content>
+  </text>
+  <shape id="12352600" label="Persegi Panjang Bulat 1" startTime="12333" endTime="12865" fillType="color" mediaFillMode="fill" parent="12352607" s=".roundrect">
+    <transform>
+      <location value="80.266602,0.000000,726.000000" />
+      <scale value="35.135002,6.089249" />
+      <rotation value="-45.000000" />
+      <opacity value="0.384766" />
+    </transform>
+    <fillColor value="#ffffd07e" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.925000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="12352603" label="Persegi Panjang Bulat 1" startTime="12866" endTime="13032" fillType="color" mediaFillMode="fill" parent="12352607" s=".roundrect">
+    <transform>
+      <location value="80.266602,0.000000,726.000000" />
+      <scale value="35.135002,6.089249" />
+      <rotation value="-45.000000" />
+      <opacity value="0.384766" />
+    </transform>
+    <fillColor value="#ffffd07e" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.925000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="12352604" label="Persegi Panjang Bulat 1" startTime="13200" endTime="13865" fillType="color" mediaFillMode="fill" parent="12352607" s=".roundrect">
+    <transform>
+      <location value="80.266602,0.000000,726.000000" />
+      <scale value="35.135002,6.089249" />
+      <rotation value="-45.000000" />
+      <opacity value="0.384766" />
+    </transform>
+    <fillColor value="#ffffd07e" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.925000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="12352601" label="Persegi Panjang Bulat 1" startTime="13900" endTime="13965" fillType="color" mediaFillMode="fill" parent="12352607" s=".roundrect">
+    <transform>
+      <location value="80.266602,0.000000,726.000000" />
+      <scale value="35.135002,6.089249" />
+      <rotation value="-45.000000" />
+      <opacity value="0.384766" />
+    </transform>
+    <fillColor value="#ffffd07e" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.925000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="12352602" label="Persegi Panjang Bulat 1" startTime="14000" endTime="15432" fillType="color" mediaFillMode="fill" parent="12352607" s=".roundrect">
+    <transform>
+      <location value="80.266602,0.000000,726.000000" />
+      <scale value="35.135002,6.089249" />
+      <rotation value="-45.000000" />
+      <opacity value="0.384766" />
+    </transform>
+    <fillColor value="#ffffd07e" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.925000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="12352605" label="Persegi Panjang Bulat 1" startTime="15466" endTime="15699" fillType="color" mediaFillMode="fill" parent="12352607" s=".roundrect">
+    <transform>
+      <location value="80.266602,0.000000,726.000000" />
+      <scale value="35.135002,6.089249" />
+      <rotation value="-45.000000" />
+      <opacity value="0.384766" />
+    </transform>
+    <fillColor value="#ffffd07e" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.925000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <shape id="12352606" label="Persegi Panjang Bulat 1" startTime="15866" endTime="16632" fillType="color" mediaFillMode="fill" parent="12352607" s=".roundrect">
+    <transform>
+      <location value="80.266602,0.000000,726.000000" />
+      <scale value="35.135002,6.089249" />
+      <rotation value="-45.000000" />
+      <opacity value="0.384766" />
+    </transform>
+    <fillColor value="#ffffd07e" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.925000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+    <property name="cornerRadius" type="float" value="25.000000" />
+  </shape>
+  <nullobj id="12352607" label="Nol 9" startTime="12333" endTime="16632" mediaFillMode="fill" parent="12352608" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.484531" v="0.000000,0.000000,-1108.500000" e="cubicBezier 0.0 1.0 0.58 1.0" />
+        <kf t="0.003954" v="7.064331,363.947632,-1108.500000" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352608" label="Nol 10" startTime="13800" endTime="14332" mediaFillMode="fill" parent="12352609" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.030075" v="236.500000,0.000000,0.000000" />
+        <kf t="0.969925" v="0.000000,0.000000,500.500000" e="step 1.0 0.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352609" label="Nol 11" startTime="14300" endTime="16632" mediaFillMode="fill" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.006861" v="960.000000,540.000000,0.000000" />
+        <kf t="0.993139" v="960.000000,540.000000,-474.964722" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <shape id="12352611" label="33fe1189826fe37bf646dbbbc3ae8bfe.jpg" startTime="16600" endTime="25799" fillType="media" fillImage="amproj:33fe1189826fe37bf646dbbbc3ae8bfe.jpg" mediaFillMode="fill" parent="12352625" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,624.500000" />
+      <scale value="3.711111,3.711111" />
+    </transform>
+    <property name="size" type="vec2" value="359.500000,540.000000" />
+  </shape>
+  <embedScene id="12352615" label="Group 4" startTime="16600" endTime="25799" fillType="intrinsic" outTime="-2147481682" mediaFillMode="fill" parent="12352625">
+    <transform>
+      <location value="0.000000,0.000000,618.500000" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <shadow direction="outside">
+      <size value="42.000000" />
+      <offset value="3.000000,8.000000" />
+    </shadow>
+    <scene title="" width="1920" height="1080" exportWidth="1920" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="7232" fps="30" modifiedTime="0" amver="1028383" ffver="106" am="com.alightcreative.motion/5.0.272.1028383" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12352612" label="0f43be8dabefdf7566ef0c3e13f66dc6.jpg" startTime="0" endTime="7232" fillType="color" fillImage="amproj:0f43be8dabefdf7566ef0c3e13f66dc6.jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="960.000000,540.000000,621.865234" />
+          <scale value="0.589815,0.589815" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+      <shape id="12352614" label="0f43be8dabefdf7566ef0c3e13f66dc6.jpg Copy" startTime="0" endTime="7232" fillType="media" fillImage="amproj:0f43be8dabefdf7566ef0c3e13f66dc6.jpg" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="960.000000,540.000000,621.865234" />
+          <scale value="0.513889,0.513889" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <text id="12352617" startTime="16600" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="293.500000,266.633911,419.500000" />
+      <scale value="2.378906,2.378906" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <shadow direction="outside" />
+    <content>oh baby</content>
+  </text>
+  <text id="12352618" label="oh baby Copy" startTime="17566" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="205.956177,-168.609131,617.500000" />
+      <scale value="1.433594,1.433594" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <effect id="com.alightcreative.effects.drawing.progress" locallyApplied="true">
+      <property name="start" type="float">
+        <kf t="0.180250" v="0.000000" />
+      </property>
+      <property name="end" type="float">
+        <kf t="0.180250" v="100.000000" e="cubicBezier 0.059768423 0.5455444 0.5179366 0.8710475" />
+        <kf t="-0.001943" v="0.000000" />
+      </property>
+    </effect>
+    <shadow direction="outside" />
+    <content>i am wreck</content>
+  </text>
+  <text id="12352619" startTime="18833" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location>
+        <kf t="0.074218" v="841.500000,12.605957,592.479492" e="elastic 0.30048287 1.0 0.0 0.18308449" />
+        <kf t="-0.002440" v="962.000000,12.605957,592.479492" />
+      </location>
+      <scale value="2.708984,2.708984" />
+      <opacity>
+        <kf t="0.074218" v="1.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-0.002440" v="0.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside">
+      <size value="12.000000" />
+    </shadow>
+    <content>when i</content>
+  </text>
+  <text id="12352620" startTime="19966" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="left">
+    <transform>
+      <location value="680.104004,139.154114,616.000000" />
+      <scale value="1.919922,1.919922" />
+    </transform>
+    <fillColor value="#ffff0000" />
+    <effect id="com.alightcreative.effects.drawing.progress" locallyApplied="true">
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float">
+        <kf t="0.231442" v="100.000000" />
+        <kf t="-0.002743" v="0.000000" />
+      </property>
+    </effect>
+    <shadow direction="outside">
+      <size value="10.000000" />
+    </shadow>
+    <content>without you </content>
+  </text>
+  <text id="12352621" startTime="21600" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" size="18.000000" font="imported?name=NutgameDEMO-Bold.ttf" wrapWidth="512" align="center">
+    <transform>
+      <location value="0.000000,0.000000,144.602539" />
+      <scale value="2.236328,2.236328" />
+      <rotation value="-26.341461" />
+      <opacity>
+        <kf t="0.115027" v="1.000000" />
+        <kf t="-0.004049" v="0.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffff0000" />
+    <shadow direction="outside">
+      <size value="11.000000" />
+    </shadow>
+    <content>i need you here</content>
+  </text>
+  <shape id="12352622" label="Persegi panjang 4" startTime="16600" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="-308.064941,161.500000,556.500000" />
+      <scale value="0.565002,11.249998" />
+      <rotation value="34.024391" />
+      <opacity value="0.453125" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.210000" />
+    </effect>
+    <effect id="com.alightcreative.effects.repeat.line" locallyApplied="true">
+      <property name="count" type="float" value="3.000000" />
+      <property name="position" type="vec2" value="1225.000000,0.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="scale" type="float" value="1.000000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="fillColor" type="color" value="#ff2d1ef6" />
+      <property name="blend" type="float" value="0.000000" />
+      <property name="colorAltCopies" type="bool" value="false" />
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="easeIn" type="float" value="0.000000" />
+      <property name="easeOut" type="float" value="0.000000" />
+      <property name="overlap" type="float" value="0.000000" />
+      <property name="shape" type="int" value="0" />
+      <property name="invert" type="bool" value="false" />
+      <property name="randomOrder" type="bool" value="false" />
+      <property name="seed" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12352624" label="Persegi panjang 4 Copy 2" startTime="16600" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="-536.500000,50.500000,556.500000" />
+      <scale value="1.375002,11.249998" />
+      <rotation value="30.731707" />
+      <opacity value="0.453125" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.210000" />
+    </effect>
+    <effect id="com.alightcreative.effects.repeat.line" locallyApplied="true">
+      <property name="count" type="float" value="3.000000" />
+      <property name="position" type="vec2" value="1225.000000,0.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="scale" type="float" value="1.000000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="fillColor" type="color" value="#ff2d1ef6" />
+      <property name="blend" type="float" value="0.000000" />
+      <property name="colorAltCopies" type="bool" value="false" />
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="easeIn" type="float" value="0.000000" />
+      <property name="easeOut" type="float" value="0.000000" />
+      <property name="overlap" type="float" value="0.000000" />
+      <property name="shape" type="int" value="0" />
+      <property name="invert" type="bool" value="false" />
+      <property name="randomOrder" type="bool" value="false" />
+      <property name="seed" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12352623" label="Persegi panjang 4 Copy" startTime="16600" endTime="25799" fillType="color" mediaFillMode="fill" parent="12352625" s=".rect">
+    <transform>
+      <location value="-1035.807129,-290.000031,556.500000" />
+      <scale value="2.983635,20.455002" />
+      <rotation value="25.243902" />
+      <opacity value="0.566406" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.210000" />
+    </effect>
+    <effect id="com.alightcreative.effects.repeat.line" locallyApplied="true">
+      <property name="count" type="float" value="2.000000" />
+      <property name="position" type="vec2" value="2524.000000,0.000000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="scale" type="float" value="1.000000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="fillColor" type="color" value="#ff2d1ef6" />
+      <property name="blend" type="float" value="0.000000" />
+      <property name="colorAltCopies" type="bool" value="false" />
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="easeIn" type="float" value="0.000000" />
+      <property name="easeOut" type="float" value="0.000000" />
+      <property name="overlap" type="float" value="0.000000" />
+      <property name="shape" type="int" value="0" />
+      <property name="invert" type="bool" value="false" />
+      <property name="randomOrder" type="bool" value="false" />
+      <property name="seed" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <nullobj id="12352625" label="Nol 12" startTime="16600" endTime="25799" mediaFillMode="fill" parent="12352626" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.114143" v="99.512329,-214.907013,-1141.500000" e="cubicBezier 0.31 0.03 0.47 1.0" />
+        <kf t="0.001739" v="130.062012,-301.407043,-1141.500000" />
+      </location>
+      <rotation>
+        <kf t="0.114143" v="-0.003995" e="cubicBezier 0.3117037 0.025606208 0.46860954 1.0" />
+      </rotation>
+    </transform>
+  </nullobj>
+  <nullobj id="12352626" label="Nol 13" startTime="17166" endTime="17599" mediaFillMode="fill" parent="12352627" type="perspective">
+    <transform>
+      <location>
+        <kf t="-0.036952" v="0.000000,0.000000,0.000000" />
+        <kf t="0.963049" v="-89.500000,272.222717,-414.500000" e="step 1.0 0.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352627" label="Nol 14" startTime="17533" endTime="19565" mediaFillMode="fill" parent="12352628" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.992618" v="0.000000,0.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+        <kf t="-0.008366" v="-49.912109,0.000000,0.000000" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352628" label="Nol 15" startTime="18666" endTime="19099" mediaFillMode="fill" parent="12352629" type="perspective">
+    <transform>
+      <location>
+        <kf t="-0.036952" v="0.000000,0.000000,0.000000" />
+        <kf t="0.963049" v="-251.726074,-83.309601,270.500000" e="step 1.0 0.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352629" label="Nol 16" startTime="19033" endTime="22165" mediaFillMode="fill" parent="12352630" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.015964" v="-9.400696,-33.500000,0.000000" />
+        <kf t="0.995211" v="83.768524,-37.960350,0.000000" e="cubicBezier 0.46950686 0.0 0.57071745 1.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352630" label="Nol 17" startTime="21400" endTime="21932" mediaFillMode="fill" parent="12352631" type="perspective">
+    <transform>
+      <location>
+        <kf t="0.030075" v="0.000000,0.000000,0.000000" />
+        <kf t="0.969925" v="207.500000,44.624573,373.875977" e="step 1.0 0.0" />
+      </location>
+    </transform>
+  </nullobj>
+  <nullobj id="12352631" label="Nol 18" startTime="21900" endTime="25799" mediaFillMode="fill" type="perspective">
+    <transform>
+      <location>
+        <kf t="-0.004104" v="960.000000,540.000000,0.000000" />
+        <kf t="0.995896" v="921.022461,540.000000,226.867188" e="cubicBezier 0.0 0.6611057 0.58 1.0" />
+      </location>
+      <rotation>
+        <kf t="0.004104" v="0.000000" />
+        <kf t="0.995896" v="26.341463" e="cubicBezier 0.0 0.7914646 0.58 1.0" />
+      </rotation>
+    </transform>
+  </nullobj>
+</scene>
