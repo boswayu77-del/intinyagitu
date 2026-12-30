@@ -1,5 +1,5 @@
 /*
- * Name = Intro 4 Jam 
+ * Name = Intro 4 Ya gitu
  * Creator = Sinjuganteng
  * Bot = NAHIDA AU
  * Note = jgn hps wm buat g mdh
