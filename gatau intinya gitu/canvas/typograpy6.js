@@ -1,3 +1,10 @@
+/*
+ * Name = Typography 6
+ * Creator = Sinjuganteng
+ * Bot = NAVIDA AI
+ * Note = jgn hps wm
+*/
+
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
